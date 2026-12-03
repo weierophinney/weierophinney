@@ -41,10 +41,10 @@ I'm known in PHP circles as "MWOP", and sometimes blog at [my personal website](
 ### Recent blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Timing Long-Running Processes on Linux](https://mwop.net/blog/2026-12-02-timing-long-processes.html)
 - [Web&amp;shy;men&amp;shy;tion support](https://mwop.net/blog/2026-09-18-webmentions.html)
 - [HTML Hyphenation Hints](https://mwop.net/blog/2026-08-31-html-shy.html)
 - [Nextcloud SSRF rules and internal address ranges](https://mwop.net/blog/2026-07-07-nextcloud-ssrf-and-internal-address-ranges.html)
-- [Musings on GenAI](https://mwop.net/blog/2026-07-06-musings-on-gen-ai.html)
 <!-- BLOG-POST-LIST:END -->
 
 -----
